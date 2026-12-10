@@ -15,16 +15,19 @@ The original is a Jupyter dashboard and a Python class that reads and writes the
 
 ![Grazioso Salvare logo](cs340-first-enhancement/cs340-first-enhancement/GraziosoSalvareLogo.png)
 
-[See the original report and code.](cs340-first-enhancement/cs340-first-enhancement/README.md)
+[See the original code.](https://github.com/jwhooley1/jwhooley1.github.io/tree/main/cs340(original)/Project%202)
 
 The first enhancement keeps that lookup and rebuilds it as a web application. The page, the server, and the database class are separate, and each user sees only the actions for their role.
 
-[See the first enhancement report and code.](EnhancementOneNarrative.md)
+[See the first enhancement report.](EnhancementOneNarrative.md)  
+[See the first enhancement code.](cs340-first-enhancement/cs340-first-enhancement/README.md)
 
 #### Project 2: Algorithms and data structures
 
-The second enhancement will be linked here.
+[See the second enhancement report.](EnhancementTwoNarrative.md)  
+[See the second enhancement code.](cs340-second-enhancement/README.md)
 
 #### Project 3: Databases
 
-The Quantigration database enhancement will be linked here.
+[See the third enhancement report.](EnhancementThreeNarrative.md)  
+[See the third enhancement code.](dad-third-enhancement/README.md)
