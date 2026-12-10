@@ -1,0 +1,36 @@
+rec_num,age_upon_outcome,animal_id,animal_type,name,breed,color,date_of_birth,datetime,monthyear,outcome_subtype,outcome_type,sex_upon_outcome,location_lat,location_long,age_upon_outcome_in_weeks
+1,1 year,A900101,Dog,Lucy,Labrador Retriever Mix,Black/White,2017-03-12,2018-03-14 11:20:00,2018-03-14T11:20:00,Foster,Adoption,Intact Female,30.2913,-97.7614,52.0
+2,18 months,A900102,Dog,Nellie,Chesapeake Bay Retriever,Brown,2016-09-02,2018-03-02 09:15:00,2018-03-02T09:15:00,Partner,Transfer,Intact Female,30.3075,-97.7241,78.0
+3,2 years,A900103,Dog,Nova,Newfoundland,Black,2016-01-20,2018-01-18 14:40:00,2018-01-18T14:40:00,,Adoption,Intact Female,30.3342,-97.6988,104.0
+4,7 months,A900104,Dog,Maple,Labrador Retriever Mix,Yellow,2017-08-01,2018-03-05 16:05:00,2018-03-05T16:05:00,Offsite,Adoption,Intact Female,30.2671,-97.7433,30.0
+5,2 years,A900105,Dog,Harbor,Newfoundland,Brown/White,2015-11-11,2018-07-20 10:00:00,2018-07-20T10:00:00,,Return to Owner,Intact Female,30.3518,-97.756,140.0
+6,1 year,A900201,Dog,Rex,German Shepherd,Black/Tan,2017-01-08,2018-07-16 13:22:00,2018-07-16T13:22:00,Foster,Adoption,Intact Male,30.3184,-97.6892,80.0
+7,1 year,A900202,Dog,Kodiak,Alaskan Malamute,Gray/White,2017-04-19,2018-06-11 08:45:00,2018-06-11T08:45:00,Partner,Transfer,Intact Male,30.2844,-97.812,60.0
+8,2 years,A900203,Dog,Wooly,Old English Sheepdog,Gray,2016-02-14,2018-06-04 15:10:00,2018-06-04T15:10:00,,Adoption,Intact Male,30.366,-97.7315,120.0
+9,9 months,A900204,Dog,Nano,Siberian Husky,White,2017-08-28,2018-06-04 12:30:00,2018-06-04T12:30:00,Foster,Adoption,Intact Male,30.2522,-97.7704,40.0
+10,1 year,A900205,Dog,Bruno,Rottweiler,Black/Tan,2016-12-01,2018-08-22 17:18:00,2018-08-22T17:18:00,,Return to Owner,Intact Male,30.2996,-97.7055,90.0
+11,1 year,A900301,Dog,Duke,Doberman Pinscher,Black/Tan,2017-02-02,2018-06-07 11:11:00,2018-06-07T11:11:00,Partner,Transfer,Intact Male,30.2766,-97.7349,70.0
+12,2 years,A900302,Dog,Sunny,Golden Retriever,Gold,2016-05-16,2018-04-16 09:50:00,2018-04-16T09:50:00,Foster,Adoption,Intact Male,30.3411,-97.7822,100.0
+13,4 years,A900303,Dog,Tracker,Bloodhound,Red,2014-03-03,2018-01-01 10:10:00,2018-01-01T10:10:00,,Adoption,Intact Male,30.2289,-97.8011,200.0
+14,3 years,A900304,Dog,King,Rottweiler,Black,2015-02-09,2018-07-23 14:14:00,2018-07-23T14:14:00,Aggressive,Euthanasia,Intact Male,30.3127,-97.6684,180.0
+15,5 months,A900305,Dog,Scout,German Shepherd,Sable,2017-12-20,2018-05-21 08:20:00,2018-05-21T08:20:00,Partner,Transfer,Intact Male,30.2899,-97.749,22.0
+16,1 year,A900401,Dog,Bella,Labrador Retriever Mix,Chocolate,2017-03-01,2018-03-01 12:00:00,2018-03-01T12:00:00,Foster,Adoption,Spayed Female,30.3012,-97.7555,52.0
+17,1 year,A900402,Dog,Max,German Shepherd,Black/Red,2017-01-15,2018-07-30 13:00:00,2018-07-30T13:00:00,,Adoption,Neutered Male,30.3288,-97.7166,80.0
+18,8 years,A900403,Dog,Captain,Newfoundland,Gray,2010-04-04,2018-04-02 16:40:00,2018-04-02T16:40:00,Suffering,Euthanasia,Intact Male,30.2655,-97.7901,416.0
+19,2 months,A900404,Dog,Pip,Labrador Retriever Mix,Yellow/White,2018-02-01,2018-04-05 09:05:00,2018-04-05T09:05:00,Partner,Transfer,Intact Female,30.3488,-97.742,10.0
+20,1 year,A900405,Dog,Cora,Cardigan Welsh Corgi Mix,Sable/White,2017-02-10,2018-02-12 11:45:00,2018-02-12T11:45:00,,Adoption,Intact Female,30.291,-97.762,52.0
+21,1 year,A900406,Dog,Bagel,Beagle Mix,Tri-color,2016-11-11,2018-03-26 15:33:00,2018-03-26T15:33:00,Foster,Return to Owner,Neutered Male,30.2744,-97.7288,70.0
+22,10 months,A900407,Cat,Whiskers,Domestic Shorthair Mix,Orange Tabby,2017-05-05,2018-03-05 10:22:00,2018-03-05T10:22:00,SCRP,Transfer,Neutered Male,30.2679,-97.7428,43.0
+23,5 months,A900408,Cat,Mittens,Domestic Shorthair Mix,Black,2017-10-10,2018-03-10 14:14:00,2018-03-10T14:14:00,SCRP,Adoption,Spayed Female,30.2701,-97.7399,22.0
+24,1 year,A900409,Dog,Freya,German Shepherd,Black/Tan,2017-01-09,2018-09-24 12:12:00,2018-09-24T12:12:00,Foster,Adoption,Intact Female,30.3199,-97.7002,90.0
+25,2 years,A900410,Dog,Goldie,Golden Retriever,Gold,2016-04-04,2018-05-14 09:09:00,2018-05-14T09:09:00,,Adoption,Spayed Female,30.3366,-97.7688,110.0
+26,5 years,A900411,Dog,Blizzard,Siberian Husky,Gray/White,2013-06-06,2018-06-18 18:18:00,2018-06-18T18:18:00,Partner,Transfer,Intact Male,30.2588,-97.8211,260.0
+27,1 year,A900412,Dog,Tank,Pit Bull Mix,Blue/White,2017-02-02,2018-04-02 08:08:00,2018-04-02T08:08:00,Foster,Adoption,Neutered Male,30.3055,-97.7333,60.0
+28,1 year,A900413,Dog,Sadie,Bloodhound,Red/White,2016-12-12,2018-06-25 11:30:00,2018-06-25T11:30:00,,Return to Owner,Intact Female,30.2444,-97.7888,80.0
+29,1 year,A900414,Dog,Cooper,Labrador Retriever Mix,Black,2017-03-03,2018-03-05 13:13:00,2018-03-05T13:13:00,Offsite,Adoption,Intact Male,30.2888,-97.7511,52.0
+30,7 months,A900415,Dog,Taco,Chihuahua Shorthair Mix,Tan,2017-08-08,2018-03-12 17:17:00,2018-03-12T17:17:00,Partner,Transfer,Intact Male,30.2715,-97.7366,30.0
+31,2 years,A900416,Dog,Rue,Australian Cattle Dog,Blue Merle,2016-06-16,2018-03-19 10:40:00,2018-03-19T10:40:00,,Adoption,Spayed Female,30.3222,-97.7744,90.0
+32,11 months,A900417,Dog,Oscar,Boxer,Brown/White,2017-04-20,2018-03-15 15:15:00,2018-03-15T15:15:00,Foster,Adoption,Intact Male,30.2977,-97.7099,48.0
+33,1 year,A900418,Dog,Moose,Great Dane,Black,2016-10-10,2018-02-12 12:12:00,2018-02-12T12:12:00,Partner,Transfer,Intact Male,30.3601,-97.7455,70.0
+34,9 months,A900419,Dog,Pearl,Poodle Mix,White,2017-06-01,2018-03-08 08:30:00,2018-03-08T08:30:00,,Adoption,Spayed Female,30.2833,-97.7601,40.0
+35,4 years,A900420,Dog,Frank,Dachshund Mix,Red,2014-05-05,2018-03-05 16:45:00,2018-03-05T16:45:00,,Return to Owner,Intact Male,30.2699,-97.7488,200.0
