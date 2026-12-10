@@ -7,19 +7,15 @@ title: Justin Whooley
 
 ## CS 499 Computer Science Capstone, SNHU
 
-#### Code review
-
-The recording will be linked here after it is finished.
-
 #### Project 1: Software engineering and design
 
 This artifact is Grazioso Salvare. A coordinator uses it to look up shelter dogs for water rescue, mountain or wilderness rescue, and disaster or individual tracking.
 
 The original is a Jupyter dashboard and a Python class that reads and writes the animals in MongoDB.
 
-![Grazioso Salvare logo](cs340-original/GraziosoSalvareLogo.png)
+![Grazioso Salvare logo](cs340-first-enhancement/cs340-first-enhancement/GraziosoSalvareLogo.png)
 
-[See the original report and code.](cs340-original.md)
+[See the original report and code.](cs340-first-enhancement/cs340-first-enhancement/README.md)
 
 The first enhancement keeps that lookup and rebuilds it as a web application. The page, the server, and the database class are separate, and each user sees only the actions for their role.
 
