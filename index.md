@@ -25,11 +25,15 @@ The first enhancement keeps that lookup and rebuilds it as a web application. Th
 
 #### Project 2: Algorithms and data structures
 
+This enhancement builds on Grazioso Salvare. The old search returned a long list of matching dogs. The new version groups dogs by breed, scores each dog by how close it is to the middle of the rescue age range, and keeps only the top 10.
+
 [Second enhancement report.](EnhancementTwoNarrative.md)  
 
 [Second enhancement code.](https://github.com/jwhooley1/jwhooley1.github.io/tree/main/cs340-second-enhancement)
 
 #### Project 3: Databases
+
+This artifact is QuantigrationUpdates from DAD 220. It stores customers, orders, and returns for a network-switch company. The enhancement moves product text onto its own table, stores states as codes with required keys, and adds a view that reports each SKU's share of returns.
 
 [Third enhancement report.](EnhancementThreeNarrative.md)  
 
