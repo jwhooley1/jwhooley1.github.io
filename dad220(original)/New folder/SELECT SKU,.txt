@@ -1,0 +1,14 @@
+SELECT SKU, 
+       ReturnCount, 
+       (ReturnCount / TotalReturns.TotalReturnCount) * 100 AS ReturnPercentage
+FROM (
+    SELECT o.SKU, 
+           COUNT(r.OrderID) AS ReturnCount
+    FROM Orders o
+    JOIN RMA r ON o.OrderID = r.OrderID
+    GROUP BY o.SKU
+) AS ReturnCounts
+JOIN (
+    SELECT COUNT(*) AS TotalReturnCount FROM RMA
+) AS TotalReturns
+ORDER BY ReturnPercentage DESC;
