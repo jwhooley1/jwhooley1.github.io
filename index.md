@@ -19,7 +19,7 @@ The original is a Jupyter dashboard and a Python class that reads and writes the
 
 The first enhancement keeps that lookup and rebuilds it as a web application. The page, the server, and the database class are separate, and each user sees only the actions for their role.
 
-[See the first enhancement report.](EnhancementOneNarrative.md)  
+[See the first enhancement report.](cs340-first-enhancement/cs340-first-enhancement/EnhancementOneNarrative.md)
 [See the first enhancement code.](cs340-first-enhancement/cs340-first-enhancement/README.md)
 
 #### Project 2: Algorithms and data structures
