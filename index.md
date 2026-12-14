@@ -11,7 +11,7 @@ title: Justin Whooley
 
 ##### 1. Professional self-assessment
 
-This program kept handing me a working problem and asking me to leave something a person could use. The job I want is in cybersecurity. I want to work on who can get to the data, how secrets are stored, and what happens when input is not trusted. The ePortfolio made me go back to old work and fix it. If a search is wrong, or a password is sitting in a file, that is mine to fix.
+For this ePortfolio I went back to old projects and enhanced them so someone else could use the result. The job I want is in cybersecurity. I want to work on who can get to the data, how secrets are stored, and what happens when input is not trusted. If a search is wrong, or a password is sitting in a file, that is mine to fix.
 
 Most of my classes were just me. I still had to build the program so it was maintainable. The database code stays in one class. The page asks that class for the data. The tests check the filters, the ranking, and who is allowed to do what. The README says how to run it. That is the part I would hand to someone else without having to walk them through the files.
 
