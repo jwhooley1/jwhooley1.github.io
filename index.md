@@ -9,8 +9,6 @@ title: Justin Whooley
 
 #### Professional assessment
 
-##### 1. Professional self-assessment
-
 For this ePortfolio I went back to old projects and enhanced them so someone else could use the result. The job I want is in cybersecurity. I want to work on who can get to the data, how secrets are stored, and what happens when input is not trusted. If a search is wrong, or a password is sitting in a file, that is mine to fix.
 
 Most of my classes were just me. I still had to build the program so it was maintainable. The database code stays in one class. The page asks that class for the data. The tests check the filters, the ranking, and who is allowed to do what. The README says how to run it. That is the part I would hand to someone else without having to walk them through the files.
@@ -22,8 +20,6 @@ Data structures taught me that how I store the data changes how much work the pr
 CS-340 also taught me to look for quiet bugs before I say a feature works. The age filter looked fine and was still wrong, because the minimum age got thrown away. A search that ran on the class, instead of on the open connection, never reached the data.
 
 The security work on this app is the part I want to keep doing. I used to leave a username and password in the program. I moved the database address and the passwords into a file that stays off git. People have to sign in. Only an admin can add, change, or delete records. Notes stay with the coordinator and the admin. Text from the database gets cleaned before it shows on the page, so a name cannot turn into code in the browser. Decide who can do what, and keep secrets out of the code.
-
-##### 2. How the artifacts fit together
 
 The technical piece that follows is the Grazioso Salvare site. It started about two years ago as a CS-340 dashboard and a MongoDB class. In this course I turned it into a small site with a login.
 
